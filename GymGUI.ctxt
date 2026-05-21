@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=GymGUI
+comment1.params=
+comment1.target=GymGUI()
+comment2.params=label
+comment2.target=javax.swing.JTextField\ addField(java.lang.String)
+comment3.params=label\ startYear\ endYear
+comment3.target=javax.swing.JComboBox\ addDateBox(java.lang.String,\ int,\ int)
+comment4.params=start\ end
+comment4.target=java.lang.String[]\ generateNumbers(int,\ int)
+comment5.params=
+comment5.target=void\ toggleFields()
+comment6.params=day\ month\ year
+comment6.target=java.lang.String\ getDate(javax.swing.JComboBox,\ javax.swing.JComboBox,\ javax.swing.JComboBox)
+comment7.params=e
+comment7.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+numComments=9
